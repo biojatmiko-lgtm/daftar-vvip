@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar AKUN VVIP</title>
+
+  <!-- Meta Tag untuk WhatsApp Preview -->
+  <meta property="og:title" content="Daftar AKUN VVIP" />
+  <meta property="og:description" content="✅ Pakai akun VVIP profit maksimal. ✅ Member baru dijamin meledak!! ✅ Sulap 50rb jadi 1jt!!" />
+  <meta property="og:image" content="https://via.placeholder.com/600x400.png?text=Daftar+VVIP" />
+  <meta property="og:url" content="https://example.com/daftar-vvip" />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <h1>Selamat Datang di AKUN VVIP</h1>
+  <p>Silakan klik tombol di bawah untuk daftar akun VVIP:</p>
+  <a href="https://example.com/daftar-vvip">
+    <button style="padding: 15px 25px; font-size: 16px; background: green; color: white; border: none; border-radius: 8px; cursor: pointer;">
+      Daftar AKUN VVIP
+    </button>
+  </a>
+</body>
+</html>
